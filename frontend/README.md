@@ -1,16 +1,33 @@
-# React + Vite
+# LeadMaster
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A full-stack **employee and lead management dashboard** with OAuth login, PostgreSQL database, Google Drive integration, data filtering, and mass email sending using MailerSend. Built with **Node.js**, **React**, and **JavaScript**.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## React Compiler
+- **OAuth Login & Signup** – Secure login with Google authentication.  
+- **Dashboard** – View and manage employee data (1000+ records supported).  
+- **Google Drive Integration** – Connect your Drive and import/export employee data.  
+- **Leads Page** – Filter and manage employee leads efficiently.  
+- **MailerSend Integration** – Send mass emails to selected employees.  
+- **Responsive UI** – Built with React for smooth user experience.  
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Frontend:** React, JavaScript, CSS  
+- **Backend:** Node.js, Express.js  
+- **Database:** PostgreSQL  
+- **Authentication:** OAuth 2.0 (Google)  
+- **Email Service:** MailerSend  
+- **File Integration:** Google Drive API  
+
+---
+
+## Installation
+
+1. Clone the repository:
+```bash
+git clone https://github.com/username/LeadMaster.git
